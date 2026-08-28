@@ -9,4 +9,13 @@ header{
     height: 20vh;
     color: white;
     background-color: red;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+ul{
+    display: flex;
+    gap: 20px;
+    align-items: center;
 }
